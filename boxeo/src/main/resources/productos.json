@@ -1,0 +1,63 @@
+
+[
+    {
+        "id": 1,
+        "nombre": "Guantes de boxeo",
+        "descripcion": "Guantes de 12 onzas",
+        "precio": 45.00
+    },
+    {
+        "id": 2,
+        "nombre": "Vendas",
+        "descripcion": "Vendas de 4 metros",
+        "precio": 8.00
+    },
+    {
+        "id": 3,
+        "nombre": "Protector bucal",
+        "descripcion": "Protector de silicona",
+        "precio": 10.00
+    },
+    {
+        "id": 4,
+        "nombre": "Saco de boxeo",
+        "descripcion": "Saco de entrenamiento",
+        "precio": 85.00
+    },
+    {
+        "id": 5,
+        "nombre": "Casco protector",
+        "descripcion": "Casco de entrenamiento",
+        "precio": 35.00
+    },
+    {
+        "id": 6,
+        "nombre": "Cuerda para saltar",
+        "descripcion": "Cuerda de velocidad",
+        "precio": 12.00
+    },
+    {
+        "id": 7,
+        "nombre": "Manoplas",
+        "descripcion": "Manoplas de entrenamiento",
+        "precio": 30.00
+    },
+    {
+        "id": 8,
+        "nombre": "Botas de boxeo",
+        "descripcion": "Botas deportivas",
+        "precio": 65.00
+    },
+    {
+        "id": 9,
+        "nombre": "Pantalon de boxeo",
+        "descripcion": "Pantalon deportivo",
+        "precio": 25.00
+    },
+    {
+        "id": 10,
+        "nombre": "Pera de boxeo",
+        "descripcion": "Pera de velocidad",
+        "precio": 40.00
+    }
+]
